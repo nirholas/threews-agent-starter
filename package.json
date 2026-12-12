@@ -10,7 +10,7 @@
 		"test": "npm run check"
 	},
 	"devDependencies": {
-		"serve": "^14.2.4"
+		"serve": "^14.2.8"
 	},
 	"engines": {
 		"node": "^22.20.0 || >=24.5.0"
